@@ -1,0 +1,5 @@
+{
+  "name": "Chez An - Cuisine Traditionnelle Vietnamienne",
+  "description": "Cuisine traditionnelle vietnamienne authentique à Montréal, Canada. Découvrez les vraies saveurs du Vietnam au 1600 Bd Henri Bourassa O.",
+  "requestFramePermissions": ["geolocation"]
+}
